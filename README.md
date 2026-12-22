@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/homedeck-logo-dark.svg">
+  <img alt="HomeDeck" src="docs/brand/homedeck-logo-light.svg" width="320">
+</picture>
+
 # HomeDeck firmware
 
 Firmware releases for HomeDeck, a 7" home display (Guition JC1060F570C, ESP32-S31).
